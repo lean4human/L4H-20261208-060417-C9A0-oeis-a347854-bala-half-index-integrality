@@ -24,6 +24,30 @@
           "value": "半下标代换使偶数项保留一个已知的整数阶乘比，并在奇数项引入半整数处的伽马函数值。证明整数性后，原阶乘比与新增的奇数项就共同组成一个整数数列。"
         }
       },
+      "review": {
+        "boundary_cases": "The index zero gives 1 because 0! = 1 and Γ(1) = 1. Both even and odd positive indices are included.",
+        "correspondence": {
+          "conclusion": "For each n : ℕ, the real term equals the real cast of an integer.",
+          "correspondence": "Substituting n/2 into the numerator parameters (12,1) and denominator parameters (6,4,3) gives (6,1/2) and (3,2,3/2). The frozen real formula and Lean term implement these coefficients and the same Gamma convention.",
+          "definitions": "The factorials at 6n, 3n, and 2n have natural arguments. Bala’s convention on p. 1 gives the remaining factors Γ(1+n/2) and Γ(1+3n/2).",
+          "hypotheses": "The only domain condition is n ≥ 0, encoded as n : ℕ. All four divisions are real.",
+          "reviewer": "site-review-DDhjIckfgIUorQVYfl-29bwJD0XQ22KQeU8eMFyoxOM",
+          "scope": "The whole A347854 sequence is covered. The adjacent third-index substitution is A347855. Its two auxiliary quotients and A347854’s supercongruence, algebraicity and stronger odd-index auxiliary ratio are separate assertions.",
+          "source_statement": "Peter Bala, Some integer ratios of factorials (August 2016), p. 5 after (11), asserts that the displayed u(n/2) appears integral for n ≥ 0. OEIS A347854 repeats the same expression."
+        },
+        "dependencies": "The target imports Mathlib.Analysis.SpecialFunctions.Gamma.Basic. The proof imports the fixed TrureTuring module D5.S3.Arith.FactorialRatio.OeisA347854BalaHalfIndexIntegral and uses its theorem result.",
+        "domains": "The index lies in ℕ, the witness in ℤ and the four divisions, Gamma factors and equality in ℝ.",
+        "evidence": {
+          "audit_sha256": "928c8cee96575f4b0206ecc885ad1506d98fc54b61d4d3af86321cdc29f9fa90",
+          "owner_pull_request": 1,
+          "proposal_sha256": "54548226b23c71b618ca6e7865bafc93120bae6bd63fcc8bf778d19b580409af"
+        },
+        "nonvacuity": "For every n : ℕ the factorials and the real Gamma denominator are positive. The Lean statement gives an actual integer witness at each index.",
+        "preparer": "site-publication-b5a4dc3106091e040157ffd450cbfd04afba018c",
+        "reviewer": "site-review-DDhjIckfgIUorQVYfl-29bwJD0XQ22KQeU8eMFyoxOM",
+        "source_sha256": "483f7e5d8f46f2220e511e717eec366c3cd697f7915d33b688946aa43083e600",
+        "target_digest": "b9daeb627a297a6ab097fc83c6e46b5d4e7a26566ccf23ded32f3238fddec5df"
+      },
       "source": {
         "authors": [
           "Peter Bala"
@@ -34,7 +58,7 @@
         "revision": "b5a4dc3106091e040157ffd450cbfd04afba018c",
         "sha256": "483f7e5d8f46f2220e511e717eec366c3cd697f7915d33b688946aa43083e600"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "b9daeb627a297a6ab097fc83c6e46b5d4e7a26566ccf23ded32f3238fddec5df"
     }
   }

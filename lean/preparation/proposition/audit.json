@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The index zero gives 1 because 0! = 1 and Γ(1) = 1. Both even and odd positive indices are included.",
+      "clause": "factorial-ratio",
+      "conclusion": "This is the first displayed substitution u(n/2) for the [12,1]/[6,4,3] ratio.",
+      "definitions": "The factorial arguments are 6n, 3n and 2n. Natural factorials are cast to ℝ before multiplication and division.",
+      "dependencies": "The target imports Mathlib.Analysis.SpecialFunctions.Gamma.Basic. The proof imports the fixed TrureTuring module D5.S3.Arith.FactorialRatio.OeisA347854BalaHalfIndexIntegral and uses its theorem result.",
+      "hypotheses": "The product of the denominator factorials is positive.",
+      "nonvacuity": "For every n : ℕ the factorials and the real Gamma denominator are positive. The Lean statement gives an actual integer witness at each index.",
+      "quantifiers": "The term is defined at every n : ℕ.",
+      "scope_and_credit": "Peter Bala posed the conjecture in his August 2016 note, p. 5 after (11), and entered A347854 on September 16, 2021. Roberto Blanco Gómez gives a full written proof in Corollary 1.5 of Zenodo 23426707. Hriday Rungta gives a second written argument in the A347854 contribution dated October 23, 2026, part (2). TrureTuring supplies the full Lean proof at 6a75e45ffa17e072af804ba14016546336421869.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The index zero gives 1 because 0! = 1 and Γ(1) = 1. Both even and odd positive indices are included.",
+      "clause": "gamma-convention",
+      "conclusion": "Bala’s convention for fractional factorials on p. 1 yields these two factors.",
+      "definitions": "The arguments are exactly 1+n/2 and 1+3n/2. Their quotient and both argument divisions are real.",
+      "dependencies": "The target imports Mathlib.Analysis.SpecialFunctions.Gamma.Basic. The proof imports the fixed TrureTuring module D5.S3.Arith.FactorialRatio.OeisA347854BalaHalfIndexIntegral and uses its theorem result.",
+      "hypotheses": "The Gamma arguments are at least 1, so the denominator is positive.",
+      "nonvacuity": "For every n : ℕ the factorials and the real Gamma denominator are positive. The Lean statement gives an actual integer witness at each index.",
+      "quantifiers": "Both Gamma factors use the same n : ℕ with the cast taken before division.",
+      "scope_and_credit": "Peter Bala posed the conjecture in his August 2016 note, p. 5 after (11), and entered A347854 on September 16, 2021. Roberto Blanco Gómez gives a full written proof in Corollary 1.5 of Zenodo 23426707. Hriday Rungta gives a second written argument in the A347854 contribution dated October 23, 2026, part (2). TrureTuring supplies the full Lean proof at 6a75e45ffa17e072af804ba14016546336421869.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The index zero gives 1 because 0! = 1 and Γ(1) = 1. Both even and odd positive indices are included.",
+      "clause": "integrality-all-indices",
+      "conclusion": "The positive proposition is exactly integer-valuedness at every n ≥ 0.",
+      "definitions": "The equation uses the real image of an integer and the real term defined above.",
+      "dependencies": "The target imports Mathlib.Analysis.SpecialFunctions.Gamma.Basic. The proof imports the fixed TrureTuring module D5.S3.Arith.FactorialRatio.OeisA347854BalaHalfIndexIntegral and uses its theorem result.",
+      "hypotheses": "There are no added hypotheses, including parity, a prime bound or a positive-index restriction.",
+      "nonvacuity": "For every n : ℕ the factorials and the real Gamma denominator are positive. The Lean statement gives an actual integer witness at each index.",
+      "quantifiers": "Every natural n, including zero, has its own witness z : ℤ.",
+      "scope_and_credit": "Peter Bala posed the conjecture in his August 2016 note, p. 5 after (11), and entered A347854 on September 16, 2021. Roberto Blanco Gómez gives a full written proof in Corollary 1.5 of Zenodo 23426707. Hriday Rungta gives a second written argument in the A347854 contribution dated October 23, 2026, part (2). TrureTuring supplies the full Lean proof at 6a75e45ffa17e072af804ba14016546336421869.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "54548226b23c71b618ca6e7865bafc93120bae6bd63fcc8bf778d19b580409af",
+  "repository": "lean4human/L4H-20261208-060417-C9A0-oeis-a347854-bala-half-index-integrality",
+  "reviewer_operation": "site-review-DDhjIckfgIUorQVYfl-29bwJD0XQ22KQeU8eMFyoxOM",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I compared the August 2016 original on pp. 1 and 5, OEIS A347854 revision #53, both production translations, the frozen manuscript and the Target.lean obtained from the review endpoint’s fixed coordinates. The ratio, the four real divisions, the Gamma convention, the domain including zero, and the integral-value conclusion agree. The adjacent A347855 proposition and the later related OEIS questions have distinct targets. Blanco Gómez’s Corollary 1.5 and Rungta’s OEIS contribution address the same all-index integrality and are credited separately from Bala and the fixed Lean declaration. The independently compiled Lean adapter proves the full frozen proposition by definitional equality.",
+  "source_digest": "483f7e5d8f46f2220e511e717eec366c3cd697f7915d33b688946aa43083e600",
+  "target_id": "proposition"
+}
